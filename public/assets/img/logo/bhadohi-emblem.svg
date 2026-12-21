@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="goldGrad" x1="12" y1="12" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2D79A"/>
+      <stop offset="48%" stop-color="#CAA05C"/>
+      <stop offset="100%" stop-color="#9A7234"/>
+    </linearGradient>
+    <linearGradient id="goldSoft" x1="20" y1="20" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6E3B4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#9A7234" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle Medallion Glow Backing -->
+  <circle cx="60" cy="60" r="52" fill="url(#goldSoft)"/>
+
+  <!-- Outer 8-Point Royal Persian Star (Rub el Hizb) -->
+  <rect x="23" y="23" width="74" height="74" rx="5" stroke="url(#goldGrad)" stroke-width="3.2"/>
+  <rect x="23" y="23" width="74" height="74" rx="5" transform="rotate(45 60 60)" stroke="url(#goldGrad)" stroke-width="3.2"/>
+
+  <!-- Inner Octagonal Loom Frame -->
+  <circle cx="60" cy="60" r="30" fill="#141416" stroke="url(#goldGrad)" stroke-width="2.2"/>
+  <circle cx="60" cy="60" r="24" stroke="url(#goldGrad)" stroke-width="1" stroke-opacity="0.55"/>
+
+  <!-- Corner Medallion Flourish Dots (Carpet Knot Accents) -->
+  <circle cx="60" cy="8.5" r="2.6" fill="url(#goldGrad)"/>
+  <circle cx="60" cy="111.5" r="2.6" fill="url(#goldGrad)"/>
+  <circle cx="8.5" cy="60" r="2.6" fill="url(#goldGrad)"/>
+  <circle cx="111.5" cy="60" r="2.6" fill="url(#goldGrad)"/>
+
+  <!-- Royal Serif "B" Monogram -->
+  <text
+    x="60"
+    y="69"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="34"
+    font-weight="700"
+    fill="url(#goldGrad)"
+    letter-spacing="1"
+  >B</text>
+</svg>
